@@ -1,0 +1,7 @@
+model,MAE,RMSE,MAPE_%,bias_%,MAE_all_rows,MAPE_fold1,MAPE_fold2,MAPE_fold3
+Baseline: equipment median $/mile x distance,178.05,264.04,8.07,1.76,229.04,7.96,8.15,8.09
+Baseline: lane x equipment median $/mile x distance,93.82,143.49,3.98,0.54,146.08,4.28,3.92,3.74
+LightGBM + market_index + quote_signal + month,81.28,116.72,3.44,1.35,133.61,4.48,3.41,2.43
+"LightGBM (geo, distance, weight, equipment, dow)",46.59,68.67,2.01,0.43,99.45,2.24,1.88,1.9
+"Log-linear ridge, no unseen-city fallback",44.53,65.9,1.87,0.44,97.45,2.1,1.74,1.78
+Log-linear ridge + KNN city fallback (FINAL),44.53,65.9,1.87,0.44,97.45,2.1,1.74,1.78
